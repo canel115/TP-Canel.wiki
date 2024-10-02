@@ -1,8 +1,8 @@
 # Version 0.1.0
 ## -Personaje (agregado)
-(Movimiento, Velocidad, salto)
+(Movimiento, Velocidadde movimiento, altura de salto)
 ## -Enemigo 1 (Muñeco malvado) (agregado) 
-(HP, Path finding, Velocidad)
+(HP, Path finding, Velocidad de movimiento)
 ## -Torre 1 (Basica) (agregado) 
 (Daño, Velocidad de ataque)
 ## -Zona inicial (agregado) 
