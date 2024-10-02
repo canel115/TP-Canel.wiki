@@ -2,4 +2,5 @@
 -Personaje (Movimiento, Velocidad, salto)
 -Enemigo 1 (Muñeco malvado) (HP, Path finding, Velocidad)
 -Torre 1 (Basica) (Daño, Velocidad de ataque)
--Nivel 1 (Tutorial) (Sprites, Pathing) (Agregados/Decoracion: Casa, arboles, Murallas y texturas)
+-Zona inicial (Spawn del personaje, blocking)
+-Nivel 1 (Tutorial) (Sprites, Path) (Agregados/Decoracion: Casa, arboles, Murallas y texturas)
